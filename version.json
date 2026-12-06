@@ -1,7 +1,7 @@
 {
-  "Version": "3.3.0",
-  "DownloadUrl": "",
-  "Sha256": "",
-  "Changelog": "Релизная версия IBR Core",
+  "Version": "3.4.0",
+  "DownloadUrl": "https://github.com",
+  "Sha256": "СЮДА_ВСТАВИШЬ_SHA256_ХЕШ_НОВОГО_EXE",
+  "Changelog": "Стабильный релиз v3.4.0: 68 верифицированных параметров, очистка Working Sets и Standby RAM.",
   "Mandatory": false
 }
