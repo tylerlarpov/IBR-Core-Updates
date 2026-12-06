@@ -1,6 +1,6 @@
 {
   "Version": "3.4.0",
-  "DownloadUrl": "https://github.com",
+  "DownloadUrl": "https://github.com/tylerlarpov/IBR-Core-Updates/releases/download/v3.4.0/IBR_Core.exe
   "Sha256": "f8d8ea2ab0a547825016a2ac392a342d4245a3740ccf1bfcd902b5e3a0a8adce",
   "Changelog": "Стабильный релиз v3.4.0: 68 верифицированных параметров оптимизации, очистка Working Sets и Standby RAM в фоне, закрытие фоновых процессов перед игрой.",
   "Mandatory": false
