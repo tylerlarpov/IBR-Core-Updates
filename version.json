@@ -1,6 +1,6 @@
 {
   "Version": "3.5.0",
-  "DownloadUrl": "https://github.com",
+  "DownloadUrl": "https://github.com"/tylerlarpov/IBR-Core-Updates/releases/download/v3.5.0/IBR_Core.exe,
   "Sha256": "059547ea27dcb894601ead6427368ab9b21343eeff642ff72d4a5555376e4620",
   "Changelog": "Обновление v3.5.0: новый HUD-оверлей с кольцевыми датчиками и честным 1% Low FPS, умный фильтр совместимости под GPU/CPU/VRAM, обновлённый обзор системы и сравнение ДО/ПОСЛЕ в бенчмарках.",
   "Mandatory": true
