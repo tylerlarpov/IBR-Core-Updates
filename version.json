@@ -1,7 +1,7 @@
 {
   "Version": "3.6.0",
   "DownloadUrl": "https://github.com/tylerlarpov/IBR-Core-Updates/releases/latest/download/IBRCore.exe",
-    "Sha256": "1641A67C8E4AF854EB2C8205659555148BEAD0154E814C153E6CACCB14AF8D",
+    "Sha256": "sha256:1641a67c8e4af854eb2c820565555148bead0154e814c153e6caccb14af8d",
   "Changelog": "\u041E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435 IBR Core Next Generation",
   "Signature": "bGkEhydOWkjKJ\u002BidObhHG2icL5\u002BuB/aQOmOA2yGP0fNmd0M1O1qUPHEem4lgZf2waXLq8/2VVGMDwNu/O6SKRQ==",
   "Mandatory": false
